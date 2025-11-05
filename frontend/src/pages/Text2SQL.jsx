@@ -11,7 +11,7 @@ const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
 const Text2SQL = () => {
-  const [dbUri, setDbUri] = useState("sqlite:////app/backend/sample_company.db");
+  const [dbUri, setDbUri] = useState("sqlite:///./sample_company.db");
   const [dbType, setDbType] = useState("sqlite");
   const [isConnected, setIsConnected] = useState(false);
   const [schema, setSchema] = useState(null);
